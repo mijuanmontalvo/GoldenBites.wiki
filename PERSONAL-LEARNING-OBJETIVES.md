@@ -5,20 +5,21 @@ Data models define how data is structured and organized in a database. The main 
 - **Relational Model**:  
   This model organizes data into tables (or relations) and uses keys to connect data in different tables. It is the most common and suitable model for structured data.
 
-![alt text](image.png)
+![image](https://github.com/user-attachments/assets/83ad286c-f638-4d8f-b3e2-07b26bce41ac)
 
 - **Hierarchical Model**:  
   Organizes data in a tree structure, where each element has a unique parent. This model would not be very suitable for less flexible and uncommon booking applications.
 
-  ![alt text](image-1.png)
+![image](https://github.com/user-attachments/assets/c7caef03-823c-4da6-96c8-beb054cbccbc)
 
 - **Network Model**:  
   Similar to the hierarchical model but allows multiple and more complex relationships between nodes. It is uncommon in modern databases and is not ideal for booking applications.
 
-  ![alt text](image-2.png)
+![image](https://github.com/user-attachments/assets/538dd273-1c2c-447a-a994-388efbb3fa96)
 
 - **Documentary Model**:  
   Uses documents (such as JSON or BSON) to store data. It is useful for applications with non-homogeneous and complex data structures, although it lacks the normalization offered by relational databases.
+
 
 - **Object-Oriented Database Model**
 
@@ -26,13 +27,13 @@ Data models define how data is structured and organized in a database. The main 
 
     Objects are provided with a set of their own characteristics, which in turn differentiate them from similar objects. Similar objects can be grouped into a class and each object of this is an instance. Classes exchange data with each other through methods (messages).
 
-![alt text](image-4.png)
+![image](https://github.com/user-attachments/assets/042d4806-19a3-4f13-9c2b-c166c4659b57)
 
 - **Entity-Relationship Model**
 
     The entity-relationship model is basically the previous step to a relational database model, since it is a diagram created through some basic elements and their relationship between them:
 
-![alt text](image-5.png)
+![image](https://github.com/user-attachments/assets/07d01a29-c036-479e-9b87-2cf81cfcc819)
 
 ---
 
