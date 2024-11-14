@@ -70,7 +70,7 @@ Based on the above analysis, implementing the relational model is probably the b
    - The Dishes table can be related to Reservations using `dish_id`.  
    - Each reservation would also have a date and time associated with it, indicating when the extra dish was requested.
 
-## Demonstration of personal learning outcomes
+# Demonstration of personal learning outcomes
 
 After analyzing some database models, it has been established that the best data model for this project is the relational model. Below are some steps taken to apply the relational model to the website:
 
