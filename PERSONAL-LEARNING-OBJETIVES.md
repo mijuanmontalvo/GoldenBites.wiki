@@ -1,3 +1,5 @@
+# Personal Learning Objetives
+
 ## 1. Research on Data Models
 
 Data models define how data is structured and organized in a database. The main data models are as follows:
@@ -67,3 +69,20 @@ Based on the above analysis, implementing the relational model is probably the b
    - The Users table can be related to Reservations using a foreign key `user_id`.  
    - The Dishes table can be related to Reservations using `dish_id`.  
    - Each reservation would also have a date and time associated with it, indicating when the extra dish was requested.
+
+## Demonstration of personal learning outcomes
+
+After analyzing some database models, it has been established that the best data model for this project is the relational model. Below are some steps taken to apply the relational model to the website:
+
+- **Creating the database in phpMyAdmin (MySQL):**
+
+![image](https://github.com/user-attachments/assets/ad4d5583-3ec6-42f9-81c2-6d1159bc4944)
+
+- **Database structure:**
+
+![image](https://github.com/user-attachments/assets/e7a6bff0-c7f1-47fd-b658-9364bf3d27d9)
+
+- **Database design::**
+
+![image](https://github.com/user-attachments/assets/108468f3-38df-4c61-a644-24e13ea0a025)
+
