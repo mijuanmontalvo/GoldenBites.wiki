@@ -24,7 +24,9 @@ For the storage of user, dish and reservation information, I created a database 
 I built the frontend of the system, both for the administrator and the client. For this, I use HTML for the writing and order of the components and CSS for the design. I managed to improve the presentation of the system and improve the user experience with the designed page.
 
 - **Backend Development (PHP and JavaScript)**
+
 I implemented PHP code to process data and send it to the database and to manage user sessions. I used JavaScript to update images and to validate form fields.
 
 - **Project management with GitHub**
+
 I used GitHub to manage this project, creating a branch where I tested the functionalities, then making pull requests and their respective merges. This allowed me to have a clean and tidy work.
