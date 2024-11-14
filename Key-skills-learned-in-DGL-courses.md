@@ -11,6 +11,6 @@ During the development of this project, I have applied the skills learned in the
 
 ## Reflection on key skills applied 
 
-### User Experience and User Interface Design.
+- ** User Experience and User Interface Design. **
 
 On the one hand, I designed the interface according to the needs of the initial proposal, making sure it was a fluid and logical experience for guests making reservations, and on the other hand, it also ensures that kitchen staff can make and complete orders without much struggle. To achieve this, I first used a wireframe to plan the desktop and mobile versions.
