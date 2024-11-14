@@ -30,3 +30,9 @@ I implemented PHP code to process data and send it to the database and to manage
 - **Project management with GitHub**
 
 I used GitHub to manage this project, creating a branch where I tested the functionalities, then making pull requests and their respective merges. This allowed me to have a clean and tidy work.
+
+- **Digital project management**
+
+I planned and executed this project using good development practices, making sure to meet the objectives established at the beginning of the project and to deliver the functional solution within the estimated time.
+
+The development of this project has been an excellent opportunity to combine design and development. I am optimistic about applying this type of knowledge in other web development projects.
