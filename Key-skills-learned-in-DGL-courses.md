@@ -35,4 +35,6 @@ I used GitHub to manage this project, creating a branch where I tested the funct
 
 I planned and executed this project using good development practices, making sure to meet the objectives established at the beginning of the project and to deliver the functional solution within the estimated time.
 
-The development of this project has been an excellent opportunity to combine design and development. I am optimistic about applying this type of knowledge in other web development projects.
+## Conclusion
+
+The development of this project has been a challenge but it has also been an excellent opportunity to apply my learning about design and development. Combining the code between different programming languages ​​has been a very enriching experience. I am optimistic about applying this type of knowledge in other web development projects.
