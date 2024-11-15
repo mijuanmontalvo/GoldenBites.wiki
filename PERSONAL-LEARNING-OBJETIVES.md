@@ -86,3 +86,8 @@ After analyzing some database models, it has been established that the best data
 
 ![image](https://github.com/user-attachments/assets/108468f3-38df-4c61-a644-24e13ea0a025)
 
+## References
+
+[Ayuda ley proteccion datos](https://ayudaleyprotecciondatos.es/bases-de-datos/modelos/#Modelo_de_base_de_datos_relacional)
+
+
