@@ -5,6 +5,6 @@ Two user tests were carried out, a summary is given below:
 ## User 1 (Suhail):
 
 * When the user make a reservation is necessary a summary of reservation (total price)
-** Previous to create a reservation it is necessary a warning of creation
+* Previous to create a reservation it is necessary a warning of creation
 
 ## User 2 (Viren):
