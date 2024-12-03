@@ -2,9 +2,11 @@ Below are some of the most important challenges and learnings in this project:
 
 ## 1. Project Planning
 
-### Challenge: ### Establish an appropriate scope for the project, milestones, and new features that are consistent with delivery times.
+### Challenge:
+Establish an appropriate scope for the project, milestones, and new features that are consistent with delivery times.
 
-### Learning: ### I have improved my web project planning skills, I have learned to track activities through project task management and/or checklists, these skills will be vital when managing other future projects.
+### Learning: 
+I have improved my web project planning skills, I have learned to track activities through project task management and/or checklists, these skills will be vital when managing other future projects.
 
 2. UX (user experience) and UI (user interface)
 Challenge: Having a friendly and consistent design on both web and mobile devices, especially in the application of CSS properties, took me longer than expected, especially for the design of the information tables on web devices and this same information in the form of cards for mobile devices.
