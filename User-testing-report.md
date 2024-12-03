@@ -2,12 +2,12 @@ After building the web application, user tests were carried out in order to dete
 
 Two user tests were carried out, a summary is given below:
 
-## User 1 (Suhail):
+### User 1 (Suhail):
 
 * When the user make a reservation is necessary a summary of reservation (total price)
 * Previous to create a reservation it is necessary a warning of creation
 
-## User 2 (Viren):
+### User 2 (Viren):
 
 * Color schema (Is it passing accessibility test?)
 * User panels are quite similar for both guest and kitchen
